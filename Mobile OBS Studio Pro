@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Mobile OBS Studio Pro</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 25px 15px;
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    color: #252b36;
+    line-height: 1.7;
+}
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+}
+h1 {
+    color: #1646a0;
+    text-align: center;
+}
+h2 {
+    color: #1646a0;
+    margin-top: 28px;
+}
+.date {
+    text-align: center;
+    color: #777;
+}
+footer {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #777;
+    text-align: center;
+}
+a {
+    color: #1659bd;
+}
+@media(max-width:600px) {
+    .container { padding: 22px; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<h2 style="text-align:center;">Mobile OBS Studio Pro</h2>
+<p class="date">Last Updated: December 23, 2026</p>
+
+<h2>1. Introduction</h2>
+<p>
+Mobile OBS Studio Pro respects your privacy.
+This policy explains how information is handled
+when you use our live streaming application.
+</p>
+
+<h2>2. Information We Access</h2>
+<p>Depending on the features you use, the app may access:</p>
+<ul>
+<li>Authorized Facebook account and Page information.</li>
+<li>Authorized Google account and YouTube channel information.</li>
+<li>Live stream titles and descriptions.</li>
+<li>User-selected images and media files.</li>
+<li>Authentication information provided by Google and Meta.</li>
+</ul>
+
+<h2>3. Account Login</h2>
+<p>
+Users can connect their own Facebook and Google accounts
+through the official authentication services.
+The application does not ask users to enter their
+social media passwords directly into the app.
+</p>
+
+<h2>4. How We Use Information</h2>
+<ul>
+<li>To connect authorized social media accounts.</li>
+<li>To display available Pages and YouTube channels.</li>
+<li>To configure and manage live broadcasts.</li>
+<li>To provide streaming and broadcasting features.</li>
+</ul>
+
+<h2>5. Data Sharing</h2>
+<p>
+We do not sell users' personal information.
+Information may be transmitted to Meta or Google
+when necessary to provide services requested by users.
+</p>
+
+<h2>6. Data Security</h2>
+<p>
+We take reasonable measures to protect information
+handled by the application. However, no electronic
+storage or transmission method is completely secure.
+</p>
+
+<h2>7. Data Deletion</h2>
+<p>
+Users can disconnect their social media accounts and
+revoke permissions through the relevant platform settings.
+For data deletion requests, contact the developer
+using the support email below.
+</p>
+
+<h2>8. Children's Privacy</h2>
+<p>
+The application is not intended for children below
+the minimum age required by applicable platform terms.
+</p>
+
+<h2>9. Third-Party Privacy Policies</h2>
+<p>
+<a href="https://www.facebook.com/privacy/policy/">
+Meta Privacy Policy
+</a>
+</p>
+<p>
+<a href="https://policies.google.com/privacy">
+Google Privacy Policy
+</a>
+</p>
+
+<h2>10. Policy Updates</h2>
+<p>
+We may update this Privacy Policy when application
+features or applicable requirements change.
+</p>
+
+<h2>11. Contact Us</h2>
+<p>
+Developer: Mobile OBS Studio Pro Developer
+</p>
+<p>
+Email: YOUR_SUPPORT_EMAIL
+</p>
+
+<footer>
+© 2026 Mobile OBS Studio Pro. All rights reserved.
+</footer>
+
+</div>
+</body>
+</html>
